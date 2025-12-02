@@ -12,10 +12,7 @@ public class Main {
     }
 
     public static void methodTwo() {
-        // version: initial
-        System.out.println(
-                "methodTwo - initial version"
-        );
+        System.out.println("branchB version of methodTwo");
     }
 }
 
