@@ -5,6 +5,7 @@ public class Main {
         System.out.println("Starting program...");
         methodOne();
         methodTwo();
+        greetingInMyLanguage();
         System.out.println("Done.");
     }
     public static void methodOne() {
@@ -13,6 +14,9 @@ public class Main {
 
     public static void methodTwo() {
         System.out.println("branchB version of methodTwo");
+    }
+    public static void greetingInMyLanguage() {
+        System.out.println("Ndeewo, a bụ m ezigbo onye Java!");
     }
 }
 
