@@ -8,10 +8,7 @@ public class Main {
         System.out.println("Done.");
     }
     public static void methodOne() {
-        // version: initial
-        System.out.println(
-                "methodOne - initial version"
-        );
+        System.out.println("branchA version of methodOne");
     }
 
     public static void methodTwo() {
@@ -21,3 +18,4 @@ public class Main {
         );
     }
 }
+
